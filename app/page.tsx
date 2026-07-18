@@ -3,8 +3,8 @@
 import { LanguageProvider, useLanguage } from "@/components/language-provider"
 import { Navbar } from "@/components/navbar"
 import { About } from "@/components/sections/about"
-import { Projects } from "@/components/sections/projects"
 import { Experience } from "@/components/sections/experience"
+import { Projects } from "@/components/sections/projects"
 import { Resume } from "@/components/sections/resume"
 
 function Footer() {
@@ -22,8 +22,8 @@ export default function Page() {
       <Navbar />
       <main className="mx-auto max-w-3xl px-6">
         <About />
-        <Projects />
         <Experience />
+        <Projects />
         <Resume />
         <Footer />
       </main>

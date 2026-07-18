@@ -16,6 +16,7 @@ type ExperienceItem = {
   role: string
   company: string
   period: string
+  location: string
   description: string
 }
 
@@ -55,8 +56,8 @@ export const content: Record<Language, Content> = {
   en: {
     nav: {
       about: "About",
-      projects: "Projects",
       experience: "Experience",
+      projects: "Projects",
       resume: "Resume",
     },
     languageLabel: "Language",
@@ -65,6 +66,35 @@ export const content: Record<Language, Content> = {
       title: "Software Developer",
       tagline:
         "BComp Honours CS, University of Guelph, 2026",
+    },
+    experience: {
+      heading: "Experience",
+      items: [
+        {
+          role: "AI Model Trainer",
+          company: "DataAnnotation",
+          period: "2024 - Present",
+          location: "Online - Remote",
+          description:
+          "Trained upcoming AI models to handle code generation & debugging tasks in various languages and frameworks, as well as accomplishing these tasks in both English & Japanese. \nAnalyzed AI generated code together with conversation context to ensure accuracy, relevance, and utility. Worked on enhancing API call accuracy to promote relevant data retrieval & improved decision making.",
+        },
+        {
+          role: "Maintenance/Driver",
+          company: "Camp Katonim",
+          period: "Jul 2023 - Aug 2023",
+          location: "Keswick, Ontaio, CA",
+          description:
+          "Reported to Camp Director as a part of the leadership team; planned & implemented logistics operations.",
+        },
+        {
+          role: "Designer",
+          company: "Freelance",
+          period: "2018 — 2020",
+          location: "",
+          description:
+          "Worked with founders to design brands, interfaces, and the occasional album cover.",
+        },
+      ],
     },
     projects: {
       heading: "Projects",
@@ -89,32 +119,6 @@ export const content: Record<Language, Content> = {
             "A minimalist voice journaling app focused on speed, privacy, and quiet typography.",
           tags: ["Swift", "Design", "Audio"],
           year: "2022",
-        },
-      ],
-    },
-    experience: {
-      heading: "Experience",
-      items: [
-        {
-          role: "Senior Product Designer",
-          company: "Sora Labs",
-          period: "2022 — Present",
-          description:
-            "Lead design for the core platform, partnering closely with engineering to ship accessible, performant features.",
-        },
-        {
-          role: "Front-End Engineer",
-          company: "Studio Kumo",
-          period: "2020 — 2022",
-          description:
-            "Built design systems and marketing sites for early-stage startups across Asia and Europe.",
-        },
-        {
-          role: "Designer",
-          company: "Freelance",
-          period: "2018 — 2020",
-          description:
-            "Worked with founders to design brands, interfaces, and the occasional album cover.",
         },
       ],
     },
@@ -143,6 +147,35 @@ export const content: Record<Language, Content> = {
       tagline:
         "丁寧なデザインと信頼できるエンジニアリングが出会う、穏やかでアクセシブルなデジタル体験をつくっています。",
     },
+    experience: {
+      heading: "経歴",
+      items: [
+        {
+          role: "シニアプロダクトデザイナー",
+          company: "ソラ・ラボ",
+          period: "2022 — 現在",
+          location: "",
+          description:
+          "コアプラットフォームのデザインを主導し、エンジニアリングと密接に連携してアクセシブルで高性能な機能を提供。",
+        },
+        {
+          role: "フロントエンドエンジニア",
+          company: "スタジオ雲",
+          period: "2020 — 2022",
+          location: "",
+          description:
+          "アジアとヨーロッパの初期段階のスタートアップ向けにデザインシステムとマーケティングサイトを構築。",
+        },
+        {
+          role: "デザイナー",
+          company: "フリーランス",
+          period: "2018 — 2020",
+          location: "",
+          description:
+          "創業者と協力して、ブランド、インターフェース、時にはアルバムジャケットまでデザイン。",
+        },
+      ],
+    },
     projects: {
       heading: "プロジェクト",
       items: [
@@ -166,32 +199,6 @@ export const content: Record<Language, Content> = {
             "速度、プライバシー、静かなタイポグラフィにこだわったミニマルな音声日記アプリ。",
           tags: ["Swift", "デザイン", "オーディオ"],
           year: "2022",
-        },
-      ],
-    },
-    experience: {
-      heading: "経歴",
-      items: [
-        {
-          role: "シニアプロダクトデザイナー",
-          company: "ソラ・ラボ",
-          period: "2022 — 現在",
-          description:
-            "コアプラットフォームのデザインを主導し、エンジニアリングと密接に連携してアクセシブルで高性能な機能を提供。",
-        },
-        {
-          role: "フロントエンドエンジニア",
-          company: "スタジオ雲",
-          period: "2020 — 2022",
-          description:
-            "アジアとヨーロッパの初期段階のスタートアップ向けにデザインシステムとマーケティングサイトを構築。",
-        },
-        {
-          role: "デザイナー",
-          company: "フリーランス",
-          period: "2018 — 2020",
-          description:
-            "創業者と協力して、ブランド、インターフェース、時にはアルバムジャケットまでデザイン。",
         },
       ],
     },

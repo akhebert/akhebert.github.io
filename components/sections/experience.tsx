@@ -15,9 +15,6 @@ export function Experience() {
             key={`${item.company}-${item.period}`}
             className="flex flex-col gap-2 sm:flex-row sm:gap-6"
           >
-            <span className="font-mono text-sm text-muted-foreground sm:w-32 sm:shrink-0 sm:pt-0.5">
-              {item.period}
-            </span>
             <div className="flex-1">
               <h3 className="font-medium text-foreground">
                 {item.role}
@@ -26,6 +23,14 @@ export function Experience() {
               <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground text-pretty">
                 {item.description}
               </p>
+            </div>
+            <div className="sm:ml-auto sm:w-40 sm:shrink-0 sm:text-right">
+              <span className="block font-mono text-sm text-muted-foreground">
+                {item.period}
+              </span>
+              <span className="block italic font-mono text-xs text-muted-foreground">
+                {item.location}
+              </span>
             </div>
           </li>
         ))}

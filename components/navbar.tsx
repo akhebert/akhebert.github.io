@@ -9,8 +9,8 @@ export function Navbar() {
 
   const tabs = [
     { label: t.nav.about, href: "#about" },
-    { label: t.nav.projects, href: "#projects" },
     { label: t.nav.experience, href: "#experience" },
+    { label: t.nav.projects, href: "#projects" },
     { label: t.nav.resume, href: "#resume" },
   ]
 
