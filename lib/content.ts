@@ -76,7 +76,7 @@ export const content: Record<Language, Content> = {
           period: "2024 - Present",
           location: "Online - Remote",
           description:
-          "Trained upcoming AI models to handle code generation & debugging tasks in various languages and frameworks, as well as accomplishing these tasks in both English & Japanese. \nAnalyzed AI generated code together with conversation context to ensure accuracy, relevance, and utility. Worked on enhancing API call accuracy to promote relevant data retrieval & improved decision making.",
+            "Trained upcoming AI models to handle code generation & debugging tasks in various languages and frameworks, as well as accomplishing these tasks in both English & Japanese. <br />Analyzed AI generated code together with conversation context to ensure accuracy, relevance, and utility. Worked on enhancing API call accuracy to promote relevant data retrieval & improved decision making.",
         },
         {
           role: "Maintenance/Driver",
@@ -84,15 +84,15 @@ export const content: Record<Language, Content> = {
           period: "Jul 2023 - Aug 2023",
           location: "Keswick, Ontaio, CA",
           description:
-          "Reported to Camp Director as a part of the leadership team; planned & implemented logistics operations.",
+            "Reported directly to the Camp Director as a member of the leadership team; planned & executed logistics operations.",
         },
         {
-          role: "Designer",
-          company: "Freelance",
-          period: "2018 — 2020",
+          role: "Course Developer",
+          company: "Exceed Robotics",
+          period: "Feb 2019 — Jun 2019",
           location: "",
           description:
-          "Worked with founders to design brands, interfaces, and the occasional album cover.",
+            "Developed an introductory Python course aimed at teaching game development to children aged 7-15. <br />Created 10+ games/tutorials using the PyGames library, and drafted engaging lessons using PowerPoint.",
         },
       ],
     },
@@ -156,7 +156,7 @@ export const content: Record<Language, Content> = {
           period: "2022 — 現在",
           location: "",
           description:
-          "コアプラットフォームのデザインを主導し、エンジニアリングと密接に連携してアクセシブルで高性能な機能を提供。",
+            "コアプラットフォームのデザインを主導し、エンジニアリングと密接に連携してアクセシブルで高性能な機能を提供。",
         },
         {
           role: "フロントエンドエンジニア",
@@ -164,7 +164,7 @@ export const content: Record<Language, Content> = {
           period: "2020 — 2022",
           location: "",
           description:
-          "アジアとヨーロッパの初期段階のスタートアップ向けにデザインシステムとマーケティングサイトを構築。",
+            "アジアとヨーロッパの初期段階のスタートアップ向けにデザインシステムとマーケティングサイトを構築。",
         },
         {
           role: "デザイナー",
@@ -172,7 +172,7 @@ export const content: Record<Language, Content> = {
           period: "2018 — 2020",
           location: "",
           description:
-          "創業者と協力して、ブランド、インターフェース、時にはアルバムジャケットまでデザイン。",
+            "創業者と協力して、ブランド、インターフェース、時にはアルバムジャケットまでデザイン。",
         },
       ],
     },

@@ -18,10 +18,10 @@ export function Experience() {
             <div className="flex-1">
               <h3 className="font-medium text-foreground">
                 {item.role}
-                <span className="text-muted-foreground"> · {item.company}</span>
+                <span className="italic text-muted-foreground"> · {item.company}</span>
               </h3>
               <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground text-pretty">
-                {item.description}
+                <span dangerouslySetInnerHTML={{ __html: item.description }} />
               </p>
             </div>
             <div className="sm:ml-auto sm:w-40 sm:shrink-0 sm:text-right">
