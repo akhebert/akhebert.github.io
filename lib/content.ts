@@ -71,10 +71,18 @@ export const content: Record<Language, Content> = {
       heading: "Experience",
       items: [
         {
+          role: "System Engineer",
+          company: "Bilingual Gate, Inc",
+          period: "Apr 2026 - Present",
+          location: "Tokyo, Japan",
+          description:
+            "",
+        },
+        {
           role: "AI Model Trainer",
           company: "DataAnnotation",
           period: "2024 - Present",
-          location: "Online - Remote",
+          location: "Remote",
           description:
             "Trained upcoming AI models to handle code generation & debugging tasks in various languages and frameworks, as well as accomplishing these tasks in both English & Japanese. <br />Analyzed AI generated code together with conversation context to ensure accuracy, relevance, and utility. Worked on enhancing API call accuracy to promote relevant data retrieval & improved decision making.",
         },
@@ -90,7 +98,7 @@ export const content: Record<Language, Content> = {
           role: "Course Developer",
           company: "Exceed Robotics",
           period: "Feb 2019 — Jun 2019",
-          location: "",
+          location: "Toronto, Ontario, CA",
           description:
             "Developed an introductory Python course aimed at teaching game development to children aged 7-15. <br />Created 10+ games/tutorials using the PyGames library, and drafted engaging lessons using PowerPoint.",
         },
@@ -100,25 +108,32 @@ export const content: Record<Language, Content> = {
       heading: "Projects",
       items: [
         {
-          title: "Hanabi Design System",
+          title: "Animal Archive",
           description:
-            "A token-driven component library that unified design and code across six product teams.",
-          tags: ["React", "TypeScript", "Figma"],
-          year: "2024",
+            "",
+          tags: ["Dart", "Flutter", "Firebase"],
+          year: "2025",
         },
         {
-          title: "Murasaki Analytics",
+          title: "Metropolitan Housing & Labour Analysis",
           description:
-            "A real-time dashboard that turns dense event data into clear, actionable stories.",
-          tags: ["Next.js", "D3", "Postgres"],
+            "",
+          tags: ["TypeScript", "Vite", "TailwindCSS", "Java", "Python", "MariaDB", "Docker"],
+          year: "2025",
+        },
+        {
+          title: "ReviseIt",
+          description:
+            "",
+          tags: ["TypeScript", "Next.js", "PostCSS", "Java", "MariaDB", "Docker"],
+          year: "2025",
+        },
+        {
+          title: "Billiards Game",
+          description:
+            "",
+          tags: ["C", "Python", "HTML", "JavaScript"],
           year: "2023",
-        },
-        {
-          title: "Koe Voice Notes",
-          description:
-            "A minimalist voice journaling app focused on speed, privacy, and quiet typography.",
-          tags: ["Swift", "Design", "Audio"],
-          year: "2022",
         },
       ],
     },
