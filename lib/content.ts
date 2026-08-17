@@ -1,8 +1,8 @@
 export type Language = "en" | "ja"
 
-export const languages: { code: Language; label: string }[] = [
-  { code: "en", label: "English" },
-  { code: "ja", label: "Japanese" },
+export const languages: { code: Language; label: string[] }[] = [
+  { code: "en", label: ["English", "英語/English"] },
+  { code: "ja", label: ["Japanese/日本語", "日本語"] },
 ]
 
 type Project = {
@@ -31,7 +31,7 @@ type Content = {
   about: {
     name: string
     title: string
-    tagline: string
+    description: string
   }
   projects: {
     heading: string
@@ -62,10 +62,10 @@ export const content: Record<Language, Content> = {
     },
     languageLabel: "Language",
     about: {
-      name: "Kouta Hebert",
+      name: "Kouta Hébert",
       title: "Software Developer",
-      tagline:
-        "BComp Honours CS, University of Guelph, 2026",
+      description: //TODO 
+        "I am a software developer with a passion for <br /><br />Graduated from the University of Guelph with a Bachelor of Computing, Honours Computer Science in 2026.",
     },
     experience: {
       heading: "Experience",
@@ -110,28 +110,28 @@ export const content: Record<Language, Content> = {
         {
           title: "Animal Archive",
           description:
-            "",
+            "A mobile application that allows users to take images of animals, identify them using a custom AI model, and store them in a personal archive. Complete with a social component allowing for in-app sharing and chats, the app is designed around gamification to encourage users to explore and learn about the wildlife around them.",
           tags: ["Dart", "Flutter", "Firebase"],
           year: "2025",
         },
         {
           title: "Metropolitan Housing & Labour Analysis",
           description:
-            "",
+            "A full-stack analytical webapp built for examining housing and labor market trends in major metropolitan areas across Canada.",
           tags: ["TypeScript", "Vite", "TailwindCSS", "Java", "Python", "MariaDB", "Docker"],
           year: "2025",
         },
         {
           title: "ReviseIt",
           description:
-            "",
+            "A Google Chrome extension, developed during a 48-hour hackathon, that allows users to bookmark articles & blogs online and later revisit them with the scroll position intact. The extension also allows users to generate a short-form quiz based on the content of the bookmarked article, which can be used to test their knowledge and retention of the material.",
           tags: ["TypeScript", "Next.js", "PostCSS", "Java", "MariaDB", "Docker"],
           year: "2025",
         },
         {
           title: "Billiards Game",
           description:
-            "",
+            "A simple billiards game. <br />The backend is written entirely in C, with swig used to generate a Python wrapper.",
           tags: ["C", "Python", "HTML", "JavaScript"],
           year: "2023",
         },
@@ -146,7 +146,7 @@ export const content: Record<Language, Content> = {
       educationDetail: "B.A. in Interaction Design — Tokyo Institute of Design, 2018",
       skills: "Skills",
     },
-    footer: "Designed & built by Aoi Tanaka.",
+    footer: "Designed & built by Kouta Hébert.",
   },
   ja: {
     nav: {
@@ -157,37 +157,44 @@ export const content: Record<Language, Content> = {
     },
     languageLabel: "言語",
     about: {
-      name: "田中 葵",
-      title: "プロダクトデザイナー兼開発者",
-      tagline:
+      name: "エベア 航汰",
+      title: "Software Developer",
+      description:
         "丁寧なデザインと信頼できるエンジニアリングが出会う、穏やかでアクセシブルなデジタル体験をつくっています。",
     },
     experience: {
       heading: "経歴",
       items: [
         {
-          role: "シニアプロダクトデザイナー",
-          company: "ソラ・ラボ",
-          period: "2022 — 現在",
-          location: "",
-          description:
-            "コアプラットフォームのデザインを主導し、エンジニアリングと密接に連携してアクセシブルで高性能な機能を提供。",
+          role: "System Engineer",
+          company: "Bilingual Gate, Inc",
+          period: "Apr 2026 - Present",
+          location: "Tokyo, Japan",
+          description: "",
         },
         {
-          role: "フロントエンドエンジニア",
-          company: "スタジオ雲",
-          period: "2020 — 2022",
-          location: "",
+          role: "AI Model Trainer",
+          company: "DataAnnotation",
+          period: "2024 - Present",
+          location: "Remote",
           description:
-            "アジアとヨーロッパの初期段階のスタートアップ向けにデザインシステムとマーケティングサイトを構築。",
+            "コード生成やデバッグといったタスクを、複数言語とフレームワークで扱えるようにするための新しいAIモデルをトレーニングしました。これらのタスクは英語と日本語の両方で実行できるようにしました。<br />生成されたコードを会話の文脈と照らし合わせて、正確性、関連性、実用性を確認しました。関連データの取得と意思決定の改善のため、API呼び出しの精度向上にも取り組みました。",
         },
         {
-          role: "デザイナー",
-          company: "フリーランス",
-          period: "2018 — 2020",
-          location: "",
+          role: "Maintenance/Driver",
+          company: "Camp Katonim",
+          period: "Jul 2023 - Aug 2023",
+          location: "Keswick, Ontaio, CA",
           description:
-            "創業者と協力して、ブランド、インターフェース、時にはアルバムジャケットまでデザイン。",
+            "リーダーシップチームの一員としてキャンプディレクターに直接報告し、ロジスティクス業務の計画と実行を担当しました。",
+        },
+        {
+          role: "Course Developer",
+          company: "Exceed Robotics",
+          period: "Feb 2019 — Jun 2019",
+          location: "Toronto, Ontario, CA",
+          description:
+            "7〜15歳の子ども向けにゲーム開発を教えることを目的とした入門Pythonコースを作成しました。<br />PyGamesライブラリを用いて10本以上のゲーム／チュートリアルを作成し、PowerPointで魅力的なレッスンを作成しました。",
         },
       ],
     },
@@ -195,25 +202,32 @@ export const content: Record<Language, Content> = {
       heading: "プロジェクト",
       items: [
         {
-          title: "花火デザインシステム",
+          title: "Animal Archive",
           description:
-            "デザインとコードを6つのプロダクトチームで統一した、トークン駆動のコンポーネントライブラリ。",
-          tags: ["React", "TypeScript", "Figma"],
-          year: "2024",
+            "ユーザーが動物の写真を撮影し、カスタムAIモデルで識別して個人アーカイブに保存できるモバイルアプリ。アプリ内で共有やチャットができるソーシャル機能を備え、ゲーミフィケーションによりユーザーが周囲の野生動物を探索し学ぶことを促します。",
+          tags: ["Dart", "Flutter", "Firebase"],
+          year: "2025",
         },
         {
-          title: "紫アナリティクス",
+          title: "Metropolitan Housing & Labour Analysis",
           description:
-            "膨大なイベントデータを、明確で実行可能なストーリーへと変えるリアルタイムダッシュボード。",
-          tags: ["Next.js", "D3", "Postgres"],
+            "カナダの主要都市圏における住宅と労働市場の動向を分析するために作られたフルスタックの分析ウェブアプリ。",
+          tags: ["TypeScript", "Vite", "TailwindCSS", "Java", "Python", "MariaDB", "Docker"],
+          year: "2025",
+        },
+        {
+          title: "ReviseIt",
+          description:
+            "48時間のハッカソンで開発されたGoogle Chrome拡張。記事やブログをブックマークして後でスクロール位置を保持したまま再訪できる機能を提供します。ブックマークした記事の内容から短いクイズを生成し、知識や記憶の定着を確認できる機能も備えています。",
+          tags: ["TypeScript", "Next.js", "PostCSS", "Java", "MariaDB", "Docker"],
+          year: "2025",
+        },
+        {
+          title: "Billiards Game",
+          description:
+            "シンプルなビリヤードゲーム。バックエンドは完全にCで実装され、swigでPythonラッパーを生成しました。",
+          tags: ["C", "Python", "HTML", "JavaScript"],
           year: "2023",
-        },
-        {
-          title: "声 ボイスノート",
-          description:
-            "速度、プライバシー、静かなタイポグラフィにこだわったミニマルな音声日記アプリ。",
-          tags: ["Swift", "デザイン", "オーディオ"],
-          year: "2022",
         },
       ],
     },

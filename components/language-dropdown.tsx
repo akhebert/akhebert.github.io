@@ -40,7 +40,7 @@ export function LanguageDropdown() {
         className="flex items-center gap-2 rounded-md border border-border bg-card px-3 py-1.5 text-sm text-foreground transition-colors hover:border-foreground/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
       >
         <Globe className="size-4 text-muted-foreground" aria-hidden="true" />
-        <span>{current?.label}</span>
+        <span>{current?.code === "en" ? current?.label[0] : current?.label[1]}</span>
         <ChevronDown
           className={cn(
             "size-4 text-muted-foreground transition-transform",
@@ -71,7 +71,7 @@ export function LanguageDropdown() {
                     selected ? "text-foreground" : "text-muted-foreground",
                   )}
                 >
-                  {lang.label}
+                  {current?.code === "en" ? lang.label[0] : lang.label[1]}
                   {selected && <Check className="size-4 text-accent" aria-hidden="true" />}
                 </button>
               </li>

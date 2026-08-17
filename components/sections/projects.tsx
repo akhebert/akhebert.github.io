@@ -29,7 +29,7 @@ export function Projects() {
                   />
                 </h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground text-pretty">
-                  {project.description}
+                  <span dangerouslySetInnerHTML={{ __html: project.description }} />
                 </p>
                 <div className="mt-3 flex flex-wrap gap-2">
                   {project.tags.map((tag) => (
