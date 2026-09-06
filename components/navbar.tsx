@@ -3,6 +3,7 @@
 import { useLanguage } from "@/components/language-provider"
 import { LanguageDropdown } from "@/components/language-dropdown"
 import { ThemeToggle } from "@/components/theme-toggle"
+import { ExternalLink } from "lucide-react"
 
 export function Navbar() {
   const { t } = useLanguage()
@@ -11,7 +12,7 @@ export function Navbar() {
     { label: t.nav.about, href: "#about" },
     { label: t.nav.experience, href: "#experience" },
     { label: t.nav.projects, href: "#projects" },
-    { label: t.nav.resume, href: "#resume" },
+    { label: t.nav.resume, href: "/resume.pdf", external: true },
   ]
 
   const handleScroll = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
@@ -33,13 +34,25 @@ export function Navbar() {
           <ul className="flex items-center gap-5 sm:gap-7">
             {tabs.map((tab) => (
               <li key={tab.href}>
-                <a
-                  href={tab.href}
-                  onClick={(e) => handleScroll(e, tab.href)}
-                  className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                >
-                  {tab.label}
-                </a>
+                {tab.external ? (
+                  <a
+                    href={tab.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm text-muted-foreground inline-flex items-center gap-1 transition-colors hover:text-foreground"
+                  >
+                    <span>{tab.label}</span>
+                    <ExternalLink className="size-4" aria-hidden="true" />
+                  </a>
+                ) : (
+                  <a
+                    href={tab.href}
+                    onClick={(e) => handleScroll(e, tab.href)}
+                    className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+                  >
+                    {tab.label}
+                  </a>
+                )}
               </li>
             ))}
           </ul>

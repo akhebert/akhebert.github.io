@@ -5,7 +5,6 @@ import { Navbar } from "@/components/navbar"
 import { About } from "@/components/sections/about"
 import { Experience } from "@/components/sections/experience"
 import { Projects } from "@/components/sections/projects"
-import { Resume } from "@/components/sections/resume"
 
 function Footer() {
   const { t } = useLanguage()
@@ -24,7 +23,6 @@ export default function Page() {
         <About />
         <Experience />
         <Projects />
-        <Resume />
         <Footer />
       </main>
     </LanguageProvider>

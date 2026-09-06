@@ -64,8 +64,8 @@ export const content: Record<Language, Content> = {
     about: {
       name: "Kouta Hébert",
       title: "Software Developer",
-      description: //TODO 
-        "I am a software developer with a passion for <br /><br />Graduated from the University of Guelph with a Bachelor of Computing, Honours Computer Science in 2026.",
+      description:
+        "Bachelor of Computing, Honours Computer Science | University of Guelph, 2026",
     },
     experience: {
       heading: "Experience",
@@ -146,7 +146,7 @@ export const content: Record<Language, Content> = {
       educationDetail: "B.A. in Interaction Design — Tokyo Institute of Design, 2018",
       skills: "Skills",
     },
-    footer: "Designed & built by Kouta Hébert.",
+    footer: "",
   },
   ja: {
     nav: {
@@ -160,7 +160,7 @@ export const content: Record<Language, Content> = {
       name: "エベア 航汰",
       title: "Software Developer",
       description:
-        "丁寧なデザインと信頼できるエンジニアリングが出会う、穏やかでアクセシブルなデジタル体験をつくっています。",
+        "2026年 ゲルフ大学情報学部コンピュータサイエンス学科卒業",
     },
     experience: {
       heading: "経歴",
