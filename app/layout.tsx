@@ -16,7 +16,7 @@ const instrumentSerif = Instrument_Serif({
 })
 
 export const metadata: Metadata = {
-  title: 'Kouta Hebert - Portfolio',
+  title: 'Portfolio',
   icons: {
     icon: [
       {

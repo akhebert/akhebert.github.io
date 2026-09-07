@@ -7,11 +7,8 @@ import { Experience } from "@/components/sections/experience"
 import { Projects } from "@/components/sections/projects"
 
 function Footer() {
-  const { t } = useLanguage()
   return (
-    <footer className="border-t border-border py-10">
-      <p className="font-mono text-xs text-muted-foreground">{t.footer}</p>
-    </footer>
+    <footer className="border-t border-border py-10" />
   )
 }
 

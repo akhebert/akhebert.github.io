@@ -7,7 +7,10 @@ export const languages: { code: Language; label: string[] }[] = [
 
 type Project = {
   title: string
+  hostedLink: string
+  github: string
   description: string
+  highlights: string[]
   tags: string[]
   year: string
 }
@@ -49,7 +52,6 @@ type Content = {
     educationDetail: string
     skills: string
   }
-  footer: string
 }
 
 export const content: Record<Language, Content> = {
@@ -109,29 +111,57 @@ export const content: Record<Language, Content> = {
       items: [
         {
           title: "Animal Archive",
+          hostedLink: "",
+          github: "https://github.com/akhebert/animal-archive",
           description:
             "A mobile application that allows users to take images of animals, identify them using a custom AI model, and store them in a personal archive. Complete with a social component allowing for in-app sharing and chats, the app is designed around gamification to encourage users to explore and learn about the wildlife around them.",
+          highlights: [
+            "AI-assisted animal identification from photographs",
+            "Personal archive with searchable wildlife observations",
+            "Social sharing and in-app conversations for discoveries",
+          ],
           tags: ["Dart", "Flutter", "Firebase"],
           year: "2025",
         },
         {
           title: "Metropolitan Housing & Labour Analysis",
+          hostedLink: "",
+          github: "https://github.com/akhebert/metropolitan-housing-labour-analysis",
           description:
             "A full-stack analytical webapp built for examining housing and labor market trends in major metropolitan areas across Canada.",
+          highlights: [
+            "Interactive dashboards for housing and labor trends",
+            "Multi-region comparisons across major Canadian metros",
+            "Full-stack data pipeline and analytics workflows",
+          ],
           tags: ["TypeScript", "Vite", "TailwindCSS", "Java", "Python", "MariaDB", "Docker"],
           year: "2025",
         },
         {
           title: "ReviseIt",
+          hostedLink: "",
+          github: "https://github.com/akhebert/reviseit",
           description:
             "A Google Chrome extension, developed during a 48-hour hackathon, that allows users to bookmark articles & blogs online and later revisit them with the scroll position intact. The extension also allows users to generate a short-form quiz based on the content of the bookmarked article, which can be used to test their knowledge and retention of the material.",
+          highlights: [
+            "Bookmarks preserve scroll position for later review",
+            "Generates short-form quizzes from saved article content",
+            "Built during a compact 48-hour hackathon sprint",
+          ],
           tags: ["TypeScript", "Next.js", "PostCSS", "Java", "MariaDB", "Docker"],
           year: "2025",
         },
         {
           title: "Billiards Game",
+          hostedLink: "",
+          github: "https://github.com/akhebert/billiards-game",
           description:
             "A simple billiards game. <br />The backend is written entirely in C, with swig used to generate a Python wrapper.",
+          highlights: [
+            "C-powered physics and game backend",
+            "Python wrapper generated with swig for scripting integration",
+            "Browser-based gameplay with a lightweight interface",
+          ],
           tags: ["C", "Python", "HTML", "JavaScript"],
           year: "2023",
         },
@@ -146,7 +176,6 @@ export const content: Record<Language, Content> = {
       educationDetail: "B.A. in Interaction Design — Tokyo Institute of Design, 2018",
       skills: "Skills",
     },
-    footer: "",
   },
   ja: {
     nav: {
@@ -203,29 +232,57 @@ export const content: Record<Language, Content> = {
       items: [
         {
           title: "Animal Archive",
+          hostedLink: "",
+          github: "https://github.com/akhebert/animal-archive",
           description:
             "ユーザーが動物の写真を撮影し、カスタムAIモデルで識別して個人アーカイブに保存できるモバイルアプリ。アプリ内で共有やチャットができるソーシャル機能を備え、ゲーミフィケーションによりユーザーが周囲の野生動物を探索し学ぶことを促します。",
+          highlights: [
+            "写真から動物を識別するAI機能",
+            "個人用の生物観察アーカイブを管理",
+            "共有とチャットを通じた発見のコミュニティ化",
+          ],
           tags: ["Dart", "Flutter", "Firebase"],
           year: "2025",
         },
         {
           title: "Metropolitan Housing & Labour Analysis",
+          hostedLink: "",
+          github: "https://github.com/akhebert/metropolitan-housing-labour-analysis",
           description:
             "カナダの主要都市圏における住宅と労働市場の動向を分析するために作られたフルスタックの分析ウェブアプリ。",
+          highlights: [
+            "住宅と労働市場の可視化ダッシュボード",
+            "大都市圏をまたぐ比較分析",
+            "データ処理から分析までのフルスタック構成",
+          ],
           tags: ["TypeScript", "Vite", "TailwindCSS", "Java", "Python", "MariaDB", "Docker"],
           year: "2025",
         },
         {
           title: "ReviseIt",
+          hostedLink: "",
+          github: "https://github.com/akhebert/reviseit",
           description:
             "48時間のハッカソンで開発されたGoogle Chrome拡張。記事やブログをブックマークして後でスクロール位置を保持したまま再訪できる機能を提供します。ブックマークした記事の内容から短いクイズを生成し、知識や記憶の定着を確認できる機能も備えています。",
+          highlights: [
+            "ブックマーク後のスクロール位置の維持",
+            "保存した記事から短いクイズを生成",
+            "ハッカソンでの迅速なプロトタイプ開発",
+          ],
           tags: ["TypeScript", "Next.js", "PostCSS", "Java", "MariaDB", "Docker"],
           year: "2025",
         },
         {
           title: "Billiards Game",
+          hostedLink: "",
+          github: "https://github.com/akhebert/billiards-game",
           description:
             "シンプルなビリヤードゲーム。バックエンドは完全にCで実装され、swigでPythonラッパーを生成しました。",
+          highlights: [
+            "C言語で書かれた物理演算バックエンド",
+            "swigによるPythonラッパー生成",
+            "軽量でシンプルなブラウザゲーム体験",
+          ],
           tags: ["C", "Python", "HTML", "JavaScript"],
           year: "2023",
         },
@@ -240,6 +297,5 @@ export const content: Record<Language, Content> = {
       educationDetail: "インタラクションデザイン学士 — 東京デザイン工科大学、2018年",
       skills: "スキル",
     },
-    footer: "田中 葵 によるデザインと開発。",
   },
 }
