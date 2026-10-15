@@ -81,7 +81,7 @@ export function Projects() {
                     variant="ghost"
                     className="h-auto gap-2 p-0 font-sans text-3xl font-medium tracking-tight text-foreground hover:bg-transparent hover:text-accent sm:text-4xl"
                     onClick={() => openExternalLink(selectedProject.hostedLink)}
-                    aria-label={`Open ${selectedProject.title} project in a new tab`}
+                    aria-label={`${selectedProject.title} project`}
                   >
                     {selectedProject.title}
                     <ExternalLink aria-hidden="true" />
@@ -97,7 +97,7 @@ export function Projects() {
                   size="icon-sm"
                   className="shrink-0 text-muted-foreground hover:bg-secondary hover:text-foreground"
                   onClick={() => openExternalLink(selectedProject.github)}
-                  aria-label={`Open ${selectedProject.title} GitHub repository`}
+                  aria-label={`${selectedProject.title} GitHub repo`}
                 >
                   <span
                     aria-hidden="true"
@@ -127,7 +127,7 @@ export function Projects() {
             <div className="relative px-8 pb-12 sm:px-16 sm:pb-16" style={{paddingTop: "calc(var(--spacing) * 8)"}}>
               <div className="relative mx-auto">
                 <p className="text-base leading-relaxed text-muted-foreground sm:text-lg">
-                  <span dangerouslySetInnerHTML={{ __html: selectedProject.description }} />
+                  <span dangerouslySetInnerHTML={{ __html: selectedProject.detailedDescription }} />
                 </p>
               </div>
 
