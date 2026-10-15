@@ -1,7 +1,7 @@
 "use client"
 
 import { ArrowUpRight, ExternalLink } from "lucide-react"
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import { useLanguage } from "@/components/language-provider"
 import { SectionHeading } from "@/components/sections/section-heading"
 import { Button } from "@/components/ui/button"
@@ -9,6 +9,17 @@ import { Button } from "@/components/ui/button"
 export function Projects() {
   const { t } = useLanguage()
   const [selectedProject, setSelectedProject] = useState<(typeof t.projects.items)[number] | null>(null)
+
+  useEffect(() => {
+    if (!selectedProject) return
+
+    const originalOverflow = document.body.style.overflow
+    document.body.style.overflow = "hidden"
+
+    return () => {
+      document.body.style.overflow = originalOverflow
+    }
+  }, [selectedProject])
 
   const openExternalLink = (url: string) => {
     if (!url) return
@@ -65,14 +76,24 @@ export function Projects() {
           role="presentation"
         >
           <div
-            className="relative w-full max-w-[1220px] overflow-hidden rounded-[2rem] border border-white/20 bg-[#2d2a29]/95 shadow-[0_28px_80px_rgba(0,0,0,0.7)]"
+            className="relative max-h-[calc(100vh-3rem)] w-full max-w-[1220px] overflow-hidden rounded-[2rem] border border-border bg-card/95 shadow-[0_28px_80px_rgba(0,0,0,0.18)]"
             onClick={(event) => event.stopPropagation()}
             role="dialog"
             aria-modal="true"
             aria-labelledby="project-dialog-title"
           >
+            <Button
+              type="button"
+              variant="ghost"
+              size="icon-sm"
+              className="absolute right-4 top-4 z-20 rounded-full border border-border bg-background/80 text-muted-foreground hover:text-foreground sm:right-6 sm:top-6"
+              onClick={() => setSelectedProject(null)}
+              aria-label="Close project details"
+            >
+              <span aria-hidden="true" className="text-lg leading-none">×</span>
+            </Button>
 
-            <div className="relative z-10 mx-6 flex flex-col items-start gap-4 border-b border-muted-foreground/70 py-7 sm:mx-8 sm:py-8">
+            <div className="relative z-10 mx-6 flex flex-col items-start gap-4 border-b border-border py-7 sm:mx-8 sm:py-8">
               <div className="flex w-full items-center justify-center gap-4" style={{paddingLeft: "44px"}}>
                 {selectedProject.hostedLink ? (
                   <Button
@@ -124,7 +145,7 @@ export function Projects() {
               </div>
             </div>
 
-            <div className="relative px-8 pb-12 sm:px-16 sm:pb-16" style={{paddingTop: "calc(var(--spacing) * 8)"}}>
+            <div className="relative max-h-[calc(100vh-13rem)] overflow-y-auto bg-muted/40 px-8 pb-12 sm:px-16 sm:pb-16" style={{ paddingTop: "calc(var(--spacing) * 8)" }}>
               <div className="relative mx-auto">
                 <p className="text-base leading-relaxed text-muted-foreground sm:text-lg">
                   <span dangerouslySetInnerHTML={{ __html: selectedProject.detailedDescription }} />
@@ -135,7 +156,7 @@ export function Projects() {
                 <ul className="flex flex-col gap-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
                   {selectedProject.highlights.map((highlight) => (
                     <li key={`${selectedProject.title}-${highlight}`} className="flex items-start gap-3">
-                      <span className="mt-3 size-2 shrink-0 rounded-full bg-muted-foreground" />
+                      <span className="mt-3 size-2 shrink-0 rounded-full bg-foreground/70" />
                       <span>{highlight}</span>
                     </li>
                   ))}
